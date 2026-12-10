@@ -1,0 +1,19 @@
+/node_modules/
+/.next/
+/out/
+/coverage/
+/src/generated/prisma/
+/next-env.d.ts
+*.tsbuildinfo
+*.log
+.DS_Store
+.env*
+
+# Local workshop and agent files
+/prompts/
+/AGENTS.md
+/COST_TRACKING.md
+/ENVIRONMENT.md
+/MASTERCLASS.md
+/opencode.json
+/scripts/live-usage.mjs

@@ -1,0 +1,11 @@
+.git
+node_modules
+.next
+out
+coverage
+src/generated/prisma
+*.tsbuildinfo
+*.log
+.DS_Store
+.env*
+**/.env*
